@@ -1,5 +1,7 @@
 # Fountain — write screenplays in obsidian
 
+> **⚠️ Looking for a new maintainer.** I no longer use Obsidian myself, so I've stopped developing this plugin. The current version still works as far as I know, but don't expect fixes or new features from me. If you'd like to take it over, please comment on [the pinned issue](https://github.com/bgrundmann/obsidian-fountain/issues/45).
+
 A plugin for writing screenplays in [Fountain format](https://fountain.io) inside Obsidian. Live formatting as you type, an editable index-card view, an outline-style sidebar, PDF export, rehearsal mode, snippets — basically the bits I kept wishing for whenever I tried to use Obsidian for actual scripts.
 
 ![reading view](demo/hero.jpg)
